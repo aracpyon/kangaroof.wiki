@@ -1,4 +1,6 @@
-Welcome to the MyBnb wiki!
+Welcome to the Kangaroof wiki!
 
-# MyBnb Design Documents
+# Kangaroof Design Documents
+Kangaroof is a Airbnb clone.
 
+* [Schema](https://github.com/aracpyon/kangaroof/wiki/Schema)
