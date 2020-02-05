@@ -19,7 +19,7 @@
 * index on ```email, unique: true```
 * index on ```session_token, unique: true```
 
-##Spots(Pouches)
+## Spots(Pouches)
 
 | column name      | data type  | details                        |
 |------------------|------------|--------------------------------|
@@ -34,7 +34,7 @@
 * ```host_id``` references ```users```
 * index on ```author_id```
 
-##Reservations
+## Reservations
 | column name      | data type  | details                        |
 |------------------|------------|--------------------------------|
 | id               |  integer   | not null, primary key          |
@@ -48,7 +48,7 @@
 * call ```host_id``` through ```Spots```
 * index on ```[:spot_id, :host_id], unique: true
 
-##Reviews
+## Reviews
 | column name      | data type  | details                        |
 |------------------|------------|--------------------------------|
 | id               |  integer   | not null, primary key          |
