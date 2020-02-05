@@ -1,7 +1,7 @@
 ```
 {
-  **entities:** {
-    **Spots:** {
+  entities: {
+    Spots: {
       1: {
         id: 1,
         address: "7283 Lafayette Ave. Sloansville, NY 12160",
@@ -23,7 +23,7 @@
         hostId: 10
       }
     },
-    **users:** {
+    users: {
       10: {
         id: 10,
         name: "Ara Cho",
@@ -50,7 +50,7 @@
         reviewIds: []
       }
     },
-    **Reservations:** {
+    Reservations: {
       10: {
         spotId: 4,
         guestId: 13
@@ -68,7 +68,7 @@
         guestId: 10
       }
     },
-   **Reviews:** {
+   Reviews: {
       15: {
         spotId: 4,
         authorId: 13,
