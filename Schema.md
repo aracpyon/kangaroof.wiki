@@ -21,43 +21,43 @@
 
 ##Spots(Pouches)
 
-| column name      | data type  | details                   |
-|------------------|------------|---------------------------|
-| id               |  integer   | not null, primary key     |
-| address          |  string    | not null, indexed | 
+| column name      | data type  | details                        |
+|------------------|------------|--------------------------------|
+| id               |  integer   | not null, primary key          |
+| address          |  string    | not null, indexed              | 
 | host_id          |  integer   | not null, indexed, foreign key |
-| country_id       |  integer   | not null, foreign key |
-| city_id          |  integer   | not null, indexed, foreign key |
 | created_at       |  datetime  | not null |
 | updated_at       |  datetime  | not null  |
 
 * has many ```reviews```
+* has many ```reservations```
 * ```host_id``` references ```users```
 * index on ```author_id```
 
 ##Reservations
-| column name      | data type  | details                   |
-|------------------|------------|---------------------------|
-| id               |  integer   | not null, primary key     |
+| column name      | data type  | details                        |
+|------------------|------------|--------------------------------|
+| id               |  integer   | not null, primary key          |
 | spot_id          |  integer   | not null, indexed, foreign key | 
 | guest_id         |  integer   | not null, indexed, foreign key |
-| country_id       |  integer   | not null, foreign key |
-| city_id          |  integer   | not null, indexed, foreign key |
 | created_at       |  datetime  | not null |
 | updated_at       |  datetime  | not null  |
 
+* ```spot_id``` references ```Spots``` 
+* ```guest_id``` references ```Users```
+* call ```host_id``` through ```Spots```
+* index on ```[:spot_id, :host_id], unique: true
 
 ##Reviews
-| column name      | data type  | details                   |
-|------------------|------------|---------------------------|
-| id               |  integer   | not null, primary key     |
-| author_id        |  integer    | not null, indexed | 
-| host_id          |  integer   | not null, indexed, foreign key |
-| spot_id          |  integer   | not null, foreign key |
-| city_id          |  integer   | not null, indexed, foreign key |
+| column name      | data type  | details                        |
+|------------------|------------|--------------------------------|
+| id               |  integer   | not null, primary key          |
+| author_id        |  integer   | not null, indexed, foreign key | 
+| spot_id          |  integer   | not null, indexed, foreign key |
 | created_at       |  datetime  | not null |
 | updated_at       |  datetime  | not null  |
 
-
+* ```author_id``` references ```Users```
+* ```spot_id``` references ```Spots```
 
 
