@@ -1,6 +1,6 @@
 # Database schema
 
-## users
+## ```users``` (guests & hosts)
 
 | column name      | data type  | details                   |
 |------------------|------------|---------------------------|
@@ -12,21 +12,51 @@
 | created_at       |  datetime  | not null |
 |  updated_at      |  datetime  | not null  |
 
+* has both hosts and guests
+* ```host``` has many ```spots```
+* ```guest``` has many ```reservations```
 * index on ```username, unique: true```
 * index on ```email, unique: true```
 * index on ```session_token, unique: true```
 
-##Pouches
+##Spots(Pouches)
 
 | column name      | data type  | details                   |
 |------------------|------------|---------------------------|
 | id               |  integer   | not null, primary key     |
-| username         |  string    | not null, indexed, unique | 
-| email            |  string    | not null, indexed, unique |
-| password_digest  |  string    | not null  |
-| session_token    |  string    | not null, indexed, unique |
+| address          |  string    | not null, indexed | 
+| host_id          |  integer   | not null, indexed, foreign key |
+| country_id       |  integer   | not null, foreign key |
+| city_id          |  integer   | not null, indexed, foreign key |
 | created_at       |  datetime  | not null |
-|  updated_at      |  datetime  | not null  |
+| updated_at       |  datetime  | not null  |
+
+* has many ```reviews```
+* ```host_id``` references ```users```
+* index on ```author_id```
+
+##Reservations
+| column name      | data type  | details                   |
+|------------------|------------|---------------------------|
+| id               |  integer   | not null, primary key     |
+| spot_id          |  integer   | not null, indexed, foreign key | 
+| guest_id         |  integer   | not null, indexed, foreign key |
+| country_id       |  integer   | not null, foreign key |
+| city_id          |  integer   | not null, indexed, foreign key |
+| created_at       |  datetime  | not null |
+| updated_at       |  datetime  | not null  |
+
+
+##Reviews
+| column name      | data type  | details                   |
+|------------------|------------|---------------------------|
+| id               |  integer   | not null, primary key     |
+| author_id        |  integer    | not null, indexed | 
+| host_id          |  integer   | not null, indexed, foreign key |
+| spot_id          |  integer   | not null, foreign key |
+| city_id          |  integer   | not null, indexed, foreign key |
+| created_at       |  datetime  | not null |
+| updated_at       |  datetime  | not null  |
 
 
 
