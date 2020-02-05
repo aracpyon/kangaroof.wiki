@@ -29,8 +29,9 @@
 | created_at       |  datetime  | not null |
 | updated_at       |  datetime  | not null  |
 
+* has many ```guests```
 * has many ```reviews```
-* has many ```reservations```
+* has many ```guests``` through ```reservations```
 * ```host_id``` references ```users```
 * index on ```author_id```
 
@@ -46,7 +47,7 @@
 * ```spot_id``` references ```Spots``` 
 * ```guest_id``` references ```Users```
 * call ```host_id``` through ```Spots```
-* index on ```[:spot_id, :host_id], unique: true
+* index on ```[:spot_id, :host_id]```, unique: true
 
 ## Reviews
 | column name      | data type  | details                        |
