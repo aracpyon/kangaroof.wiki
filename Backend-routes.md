@@ -3,8 +3,8 @@
 
 # API Endpoints
 ##  ```users```
-* ```GET/api/user/:userId - returns the user information. If guest, bookings and profile; if host, list of spots and booking situation
-* ```POST/api/users - sign up
+* ```GET/api/user/:userId``` - returns the user information. If guest, bookings and profile; if host, list of spots and booking situation
+* ```POST/api/users``` - sign up
 
 ## ```session``` 
 * ```POST/api/session``` - log in
