@@ -27,7 +27,7 @@
     * (main components)
     * Footer
 
-# main component routes
+## main component routes
 
 * /
   * Home index
