@@ -1,6 +1,6 @@
-#Frontend Routes
+# Frontend Routes
 
-##component file tree
+## component file tree
 
 * frontend
    * components
@@ -27,7 +27,7 @@
     * (main components)
     * Footer
 
-#main component routes
+# main component routes
 
 * /
   * Home index
