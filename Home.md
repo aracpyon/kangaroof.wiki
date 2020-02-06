@@ -7,3 +7,4 @@ Kangaroof is an Airbnb clone.
 * [Schema](https://github.com/aracpyon/kangaroof/wiki/Schema)
 * [Sample State](https://github.com/aracpyon/kangaroof/wiki/Sample-State)
 * [Frontend routes](https://github.com/aracpyon/kangaroof/wiki/Fronted-Routes)
+* [Backend routes](https://github.com/aracpyon/kangaroof/wiki/Backend-routes)
