@@ -2,21 +2,21 @@
 
 ##component file tree
 
-|- frontend
-   |-components
-      |- Root.jsx
-      |- App.jsx
-      |- users
-      |- nav
-      |- main
-         |- search 
-         |- photowall 
-      |- spot
-         |- spot profile
-         |- calendar
-         |- reviews
-      |- user
-         |- form 
+* frontend
+   * components
+      * Root.jsx
+      * App.jsx
+      * users
+      * nav
+      * main
+         * search 
+         * photowall 
+      * spot
+         * spot profile
+         * calendar
+         * reviews
+      * user
+         * form 
 
 ## component structure
 
@@ -27,7 +27,7 @@
     * (main components)
     * Footer
 
-#component routes
+#main component routes
 
 * /
   * Home index
