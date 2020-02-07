@@ -12,6 +12,8 @@
 | created_at       |  datetime  | not null |
 |  updated_at      |  datetime  | not null  |
 
+* hosts are ```Kangaroo```
+* guests are ```joey```
 * has both hosts and guests
 * ```host``` has many ```spots```
 * ```guest``` has many ```reservations```
