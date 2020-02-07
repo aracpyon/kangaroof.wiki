@@ -37,7 +37,7 @@
 * index on ```author_id```
  
 
-## ```Reservations```
+## ```Bookings```
 | column name      | data type  | details                        |
 |------------------|------------|--------------------------------|
 | id               |  integer   | not null, primary key          |
