@@ -1,6 +1,6 @@
 # Database schema
 
-## ```users``` (guests & hosts)
+## ```users``` (Kangaroos(hosts) & Joeys(guests))
 
 | column name      | data type  | details                   |
 |------------------|------------|---------------------------|
