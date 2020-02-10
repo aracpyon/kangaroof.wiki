@@ -21,16 +21,18 @@ Kangaroof, an Airbnb clone, is an online marketplace that allows users to arrang
 * Guests(users) can reserve and arrange dates on profile
 ### 5. Reservations
 * Reservations are made on Spot's profile
+### 6. Search
+* search for the index page and search nav bar
+* google search bar
 ### 6. Reviews
 * Users(guests) can leave reviews
 * Users have to log in to leave reviews
 * Review count is displayed
-
-### 6. User Profile 
+### 7. (bonus) User Profile 
 * shows simple information (public)
 * shows reservations (private)
 * shows spots if User is a host (public)
-### 7. Messaging
+### 8. (bonus) Messaging
 * Only Users initiate messaging
 * Hosts and Users can message each other
 
