@@ -32,7 +32,7 @@
 | lat              |  float     | not null                       |
 | long             |  float     | not null                       |
 | description      |  text      | not null                       |
-| price            |  text      | not null                       |
+| price            |  float     | not null                       |
 | host_id          |  integer   | not null, indexed, foreign key |
 | created_at       |  datetime  | not null |
 | updated_at       |  datetime  | not null  |
@@ -48,8 +48,8 @@
 | column name      | data type  | details                        |
 |------------------|------------|--------------------------------|
 | id               |  integer   | not null, primary key          |
-| start_date       |  string    | not null                       |
-| end_date         |  string    | not null                       |
+| start_date       |  datetime  | not null                       |
+| end_date         |  datetime  | not null                       |
 | spot_id          |  integer   | not null, indexed, foreign key | 
 | guest_id         |  integer   | not null, indexed, foreign key |
 | created_at       |  datetime  | not null |
