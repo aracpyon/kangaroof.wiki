@@ -2,22 +2,27 @@
 
 ## component file tree
 
-* frontend
-   * components
+* /frontend
+   * /components
       * Root.jsx
       * App.jsx
       * users
-      * nav
-      * main
+      * /nav
+      * /main
          * search 
          * photowall 
-      * spot
+      * /session
+        * /login
+           * login_container
+           * login_form
+        * /signup
+           * signup_container
+           * signup_form
+      * /spot
          * spot profile
          * calendar
          * reviews
-      * user
-         * form 
-
+    
 ## component structure
 
 * Root 
