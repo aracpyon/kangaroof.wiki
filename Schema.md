@@ -27,6 +27,7 @@
 | column name      | data type  | details                        |
 |------------------|------------|--------------------------------|
 | id               |  integer   | not null, primary key          |
+| title.           | string.    | not null.  |
 | address          |  string    | not null, indexed              |
 | city             |  string    | not null                       |
 | lat              |  float     | not null                       |
