@@ -27,11 +27,11 @@
 | column name      | data type  | details                        |
 |------------------|------------|--------------------------------|
 | id               |  integer   | not null, primary key          |
-| title.           | string.    | not null.  |
+| title            | string     | not null   |
 | address          |  string    | not null, indexed              |
 | city             |  string    | not null                       |
 | lat              |  float     | not null                       |
-| long             |  float     | not null                       |
+| lng             |  float     | not null                       |
 | description      |  text      | not null                       |
 | price            |  float     | not null                       |
 | host_id          |  integer   | not null, indexed, foreign key |
