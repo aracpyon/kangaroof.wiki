@@ -68,6 +68,7 @@
 | id               |  integer   | not null, primary key          |
 | author_id        |  integer   | not null, indexed, foreign key |
 | body             |  text      | not null | 
+| rating           |  integer   | not null |
 | spot_id          |  integer   | not null, indexed, foreign key |
 | created_at       |  datetime  | not null |
 | updated_at       |  datetime  | not null  |
