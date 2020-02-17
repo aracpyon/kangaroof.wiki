@@ -60,7 +60,7 @@
 * ```spot_id``` references ```Spots``` 
 * ```guest_id``` references ```Users```
 * call ```host_id``` through ```Spots```
-* index on ```[:spot_id, :host_id]```, unique: true
+* index on ```[:spot_id, :guest_id]```, unique: true
 
 
 ## ```Reviews```
