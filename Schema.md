@@ -51,6 +51,7 @@
 | id               |  integer   | not null, primary key          |
 | start_date       |  datetime  | not null                       |
 | end_date         |  datetime  | not null                       |
+| num_guests       |  integer   | not null                       |
 | spot_id          |  integer   | not null, indexed, foreign key | 
 | guest_id         |  integer   | not null, indexed, foreign key |
 | created_at       |  datetime  | not null |
